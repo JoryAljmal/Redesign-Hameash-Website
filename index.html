@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Hameash</title>
+  <link rel="icon" href="images/iconBlue.png">
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  ul {
+    list-style: none;
+  }
+  li {
+    text-decoration: none;
+  }
+  a {
+    text-decoration: none;
+    color: inherit;
+  }
+  
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+      transform: translateY(15px);
+    }
+    100% {
+      opacity: 1;
+      transform: translate(0);
+    }
+  }
+  
+  body {
+    font-family: 'Lato', sans-serif;
+    background-image: url("images/backgroundHameshWebsite.jpg");
+    background-color: #ffffff1c;
+    background-blend-mode: soft-light;
+    background-position-y: -100px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 100vh;
+    overflow-y: hidden;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+    max-width: 100%;
+    padding: 20px;
+    width: 1500px;
+    animation: fade-in 0.4s;
+  }
+  #logo {
+    height: 90px;
+    width: auto;
+  }
+  nav {
+    &.primary-navigation {
+      margin: 0 auto;
+      display: block;
+      padding: 20px 0 0 0;  
+      text-align: right;
+      font-size: 15px;
+      
+      ul li {
+      list-style: none;
+      margin: 0 auto;
+      border-left: 2px solid rgb(14, 26, 54);
+      display: inline-block;
+      padding: 0 30px;
+      position: relative;
+      text-decoration: none;
+      text-align: right;
+      font-family: 'Alshark',sans-serif;
+    }
+    
+    li a {
+      color: rgba(14, 26, 54, 0.6);
+    }
+    li a:hover {
+      color: rgb(14, 26, 54);
+    }
+    li:hover {
+      cursor: pointer;
+    }
+    }
+  }
+  
+  a {
+    text-decoration: none;
+    &:hover {
+      color: rgb(14, 26, 54);
+    }
+  }
+  
+  .main {
+    color: #ffffff;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+    margin-top: 40vh;
+    text-align: center;
+    margin-top: 300px;
+    transform: translateY(-50%);
+    animation: fade-in 0.4s 0.1s backwards;
+  }
+
+  .heading {
+    font-size: 65px;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 25px;
+    line-height: 0.9;
+    white-space: nowrap;
+  }
+
+  .button-48 {
+    appearance: none;
+    background-color:white;
+    border-width: 0;
+    box-sizing: border-box;
+    color: rgb(14, 26, 54);
+    cursor: pointer;
+    display: inline-block;
+    font-family: Clarkson,Helvetica,sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1em;
+    margin: 0;
+    opacity: 1;
+    outline: 0;
+    padding: 1.5em 2.2em;
+    position: relative;
+    text-align: center;
+    text-decoration: none;
+    text-rendering: geometricprecision;
+    text-transform: uppercase;
+    transition: opacity 300ms cubic-bezier(.694, 0, 0.335, 1),background-color 100ms cubic-bezier(.694, 0, 0.335, 1),color 100ms cubic-bezier(.694, 0, 0.335, 1);
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    vertical-align: baseline;
+    white-space: nowrap;
+  }
+
+  .button-48:before {
+    animation: opacityFallbackOut .5s step-end forwards;
+    backface-visibility: hidden;
+    background-color: #e9e8e8;
+    clip-path: polygon(-1% 0, 0 0, -25% 100%, -1% 100%);
+    content: "";
+    height: 100%;
+    left: 0;
+    position: absolute;
+    top: 0;
+    transform: translateZ(0);
+    transition: clip-path .5s cubic-bezier(.165, 0.84, 0.44, 1), -webkit-clip-path .5s cubic-bezier(.165, 0.84, 0.44, 1);
+    width: 100%;
+  }
+
+  .button-48:hover:before {
+    animation: opacityFallbackIn 0s step-start forwards;
+    clip-path: polygon(0 0, 101% 0, 101% 101%, 0 101%);
+  }
+
+  .button-48:after {
+    background-color: #ffffff;
+  }
+
+  .button-48 span {
+    z-index: 1;
+    position: relative;
+  }
+
+  .footer {
+    display: flex;
+    align-items: center;
+    width: 900px; 
+    margin: auto;
+    color: #ffffff;
+    opacity: 0.8;
+    justify-content: space-between;
+    font-size: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    animation: fade-in 0.4s 0.2s backwards; 
+  }
+  
+  </style>
+</head>
+
+<body>
+  <header class="header">
+    <img id= "logo" src="images/LogoColor-RGB.png" alt="Hameash logo">
+    <nav role="navigation" class="primary-navigation">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a>
+        <li><a href="#">News</a></li>
+        <li><a href="#">BEP Calculator</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <main class="main">
+    <h3 style="font-family: 'AlShark',sans-serif;font-size: 25px;padding: 20px;">Welcome to Our Hameash Accountint Agency</h3>
+    <h1 class="heading">Hameash is Your First Choice</h1>
+    <button class="button-48" role="button"><span class="text">Discover more</span></button>
+
+  </main>
+  
+  <footer class="footer">
+    <p class="copyright">&copy; 2025. Copyright by Hameash</p>
+  </footer>
+
+</body>
+</html>
